@@ -1,9 +1,9 @@
 # PlatyPus
 
 A faceted, hierarchical, state-based, clustered platform monitoring system.
-That was the plan in October 2017, anyway. What is in this repository is the
-first evening's scaffolding: a C++11 daemon skeleton with signal handling and
-a forking TCP listener, before any monitoring logic was written.
+That was the plan in October 2017, anyway. What is on the `master` branch is
+the first evening's scaffolding: a C++11 daemon skeleton with signal handling
+and a forking TCP listener, before any monitoring logic was written.
 
 It is published as-is, as a historical snapshot. There is no roadmap.
 
